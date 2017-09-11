@@ -1,4 +1,4 @@
-"Weird" in the best way, drawing software the explores new ideas beyond a facsimile of analog drafting and drawing GUI tools. Some invent new ideas for making marks and capturing gestures and some work against expectations of how drawing software should behave. -- 11 September 2017 
+"Weird" in the best way, drawing software the explores new ideas beyond a facsimile of analog drafting and drawing GUI tools. Some of these tools invent new ideas for making marks and capturing gestures and some work against expectations of how drawing software should behave. -- 11 September 2017 
 
 Kid Pix. Craig Hickman, 1989
 https://en.wikipedia.org/wiki/Kid_Pix
