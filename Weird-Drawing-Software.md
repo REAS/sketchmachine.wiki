@@ -10,6 +10,9 @@ blindsketch.com. Chris Collins, 2014
 Drawing Circuits. Gottfried Haider, 2013
 * http://drawingcircuits.org/
 
+Drawing Operations Unit: Generation 1 (Mimicry). Sougwen Chung, 2015 
+* http://sougwen.com/filter/selected/Drawing-Operations-Unit-Generation-1-Mimicry
+
 FugPaint. Ben Fry, 1998
 * http://benfry.com/fugpaint/
 
