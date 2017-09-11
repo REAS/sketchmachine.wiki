@@ -25,6 +25,9 @@ Mobility Agents. John F. Simon, Jr., 2005
 Re-move. Lia, 1999-2003
 * https://anthology.rhizome.org/re-move
 
+Rhonda. Amit Pitaru et al., 2003
+* http://rhondaforever.com/
+
 Satromizer. Ben Syverson, 2009
 * https://vimeo.com/4161212
 
@@ -35,8 +38,12 @@ Signwave Auto-Illustrator. Adrian Ward, 1999
 * http://artelectronicmedia.com/artwork/auto-illustrator
 * https://vimeo.com/17593822
 
-Time Paint. John Maeda, 1994
+Teddy. Takeo Igarashi, 1999 
+* http://www-ui.is.s.u-tokyo.ac.jp/~takeo/teddy/teddy.htm
+* https://www.youtube.com/watch?v=e2H35SlLmUA
 
+Time Paint. John Maeda, 1994
+*
 
 
 
