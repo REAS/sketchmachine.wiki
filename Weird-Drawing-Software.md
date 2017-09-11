@@ -14,7 +14,7 @@ Mobility Agents. John F. Simon, Jr., 2005
 * http://www.numeral.com/projects/collaboration/mobility/mobility.php
 
 Re-move. Lia, 1999-2003
-https://anthology.rhizome.org/re-move
+* https://anthology.rhizome.org/re-move
 
 Satromizer. Ben Syverson, 2009
 * https://vimeo.com/4161212
