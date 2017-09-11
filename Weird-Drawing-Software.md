@@ -20,6 +20,9 @@ Drawing Circuits. Gottfried Haider, 2013
 Drawing Operations Unit: Generation 1 (Mimicry). Sougwen Chung, 2015 
 * http://sougwen.com/filter/selected/Drawing-Operations-Unit-Generation-1-Mimicry
 
+Flick Game. Stephen Lavelle, (DATE)
+* http://www.flickgame.org/
+
 FugPaint. Ben Fry, 1998
 * http://benfry.com/fugpaint/
 
