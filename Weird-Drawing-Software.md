@@ -1,5 +1,9 @@
 "Weird" in the best way, drawing software the explores new ideas beyond a facsimile of analog drafting and drawing GUI tools. Some of these tools invent new ideas for making marks and capturing gestures and some work against expectations of how drawing software should behave.
 
+Alchemy. Karl DD et al. 
+* http://al.chemy.org/ (Not accessible 11 Sep 2017)
+* https://www.youtube.com/watch?v=y4OwR1Pj_DU (Demo)
+
 Boopy.club. Andrew Benson, 2017
 * https://boopy.club/
 * https://giphy.com/boopygifs
