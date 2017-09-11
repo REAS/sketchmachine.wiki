@@ -7,6 +7,9 @@ Boopy.club. Andrew Benson, 2017
 blindsketch.com. Chris Collins, 2014
 * http://iamchriscollins.com/piece/blindsketch-com
 
+Drawing Circuits. Gottfried Haider, 2013
+* http://drawingcircuits.org/
+
 FugPaint. Ben Fry, 1998
 * http://benfry.com/fugpaint/
 
