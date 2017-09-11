@@ -45,6 +45,9 @@ Teddy. Takeo Igarashi, 1999
 Time Paint. John Maeda, 1994
 * (URL)
 
+Shrub. Jeffrey Scudder, 2014
+* https://www.youtube.com/watch?v=NTc6pf6OrI4
+
 StyleClash. Jochem van der Spek, 2011
 * https://vimeo.com/33715912
 
@@ -65,3 +68,4 @@ Muro
 
 DRAWING MACHINES
 
+***
