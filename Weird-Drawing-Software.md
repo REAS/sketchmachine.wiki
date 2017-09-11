@@ -1,4 +1,4 @@
-"Weird" in the best way, drawing software the explores new ideas beyond a facsimile of analog drafting and drawing GUI tools. Some of these tools invent new ideas for making marks and capturing gestures and some work against expectations of how drawing software should behave. -- 11 September 2017 
+"Weird" in the best way, drawing software the explores new ideas beyond a facsimile of analog drafting and drawing GUI tools. Some of these tools invent new ideas for making marks and capturing gestures and some work against expectations of how drawing software should behave.
 
 Boopy.club. Andrew Benson, 2017
 * https://boopy.club/
@@ -43,7 +43,25 @@ Teddy. Takeo Igarashi, 1999
 * https://www.youtube.com/watch?v=e2H35SlLmUA
 
 Time Paint. John Maeda, 1994
-*
+* (URL)
 
+StyleClash. Jochem van der Spek, 2011
+* https://vimeo.com/33715912
 
+***
+
+AND... 
+
+MacPaint
+* http://www.computerhistory.org/atchm/macpaint-and-quickdraw-source-code/
+
+Harmony
+* http://mrdoob.com/projects/harmony/
+
+Muro
+* https://muro.deviantart.com/
+
+***
+
+DRAWING MACHINES
 
