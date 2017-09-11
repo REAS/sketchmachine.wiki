@@ -4,6 +4,9 @@ Boopy.club. Andrew Benson, 2017
 * https://boopy.club/
 * https://giphy.com/boopygifs
 
+blindsketch.com. Chris Collins, 2014
+* http://iamchriscollins.com/piece/blindsketch-com#bs2
+
 FugPaint. Ben Fry, 1998
 * http://benfry.com/fugpaint/
 
