@@ -31,8 +31,12 @@ Satromizer. Ben Syverson, 2009
 Scriptographer. Jürg Lehni, 2001-2012
 * http://juerglehni.com/works/scriptographer
 
-Signwave Auto-Illustrator, Adrian Ward, 1999
+Signwave Auto-Illustrator. Adrian Ward, 1999
 * http://artelectronicmedia.com/artwork/auto-illustrator
 * https://vimeo.com/17593822
+
+Time Paint. John Maeda, 1994
+
+
 
 
