@@ -35,6 +35,9 @@ FugPaint. Ben Fry, 1998
 G-Speak Draw. Kate Hollenbach, 2009
 * http://www.katehollenbach.com/g-speak-draw/
 
+Inchworm Animation. Bob Sabiston, 2011
+* https://www.youtube.com/watch?v=yXmrxvMtwzI
+
 ink space. Zach Lieberman, 2015
 * https://www.youtube.com/watch?v=cufd7XnG4A8
 
