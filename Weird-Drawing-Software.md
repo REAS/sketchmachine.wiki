@@ -1,5 +1,11 @@
 "Weird" in the best way, drawing software that explores new ideas beyond facsimilies of analog drafting and drawing GUI tools. Some of these tools invent new ideas for making marks and capturing gestures, some work against expectations of how drawing software ought to behave.
 
+***
+
+List from J.A.S.: https://github.com/justanothersystem/tools/tree/master
+
+***
+
 Audiovisual Environment Suite. Golan Levin, 2000
 * http://www.flong.com/projects/aves/
 
