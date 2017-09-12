@@ -73,6 +73,9 @@ Teddy. Takeo Igarashi, 1999
 Time Paint. John Maeda, 1994
 * (URL)
 
+ShadowDraw. Yong Jae Lee et al., 2011
+* https://www.youtube.com/watch?v=zh_-HUdQwow
+
 Shrub. Jeffrey Scudder, 2014
 * https://www.youtube.com/watch?v=NTc6pf6OrI4
 
