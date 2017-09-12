@@ -116,3 +116,8 @@ Interactive Robotic Painting Machine. Ben Grosser, 2011
 * http://bengrosser.com/projects/interactive-robotic-painting-machine/
 
 ***
+
+PROGRAMMING PLATFORMS/LIBRARIES FOR DRAWING (FRAGMENTED LIST)
+
+Context Free. Chris Coyne et al., 2005 (?)
+* https://www.contextfreeart.org/
