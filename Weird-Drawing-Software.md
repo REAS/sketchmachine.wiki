@@ -84,4 +84,7 @@ Muro
 
 DRAWING MACHINES
 
+Interactive Robotic Painting Machine. Ben Grosser, 2011
+* http://bengrosser.com/projects/interactive-robotic-painting-machine/
+
 ***
