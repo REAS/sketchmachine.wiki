@@ -94,7 +94,17 @@ Muro
 
 ***
 
-DRAWING MACHINES
+AUTONOMOUS (FRAGMENTED LIST)
+
+E-volved Cultures. Driessens & Verstappen, 2005-2011
+* https://notnot.home.xs4all.nl/evolvedimages/evolvedcultures/evolvedcultures.html
+
+Relazioni Emergenti. Mauro Annunziato and Piero Pierucci, 2000
+* https://www.digitalartarchive.at/database/general/work/relazioni-emergenti.html
+
+***
+
+DRAWING MACHINES (FRAGMENTED LIST)
 
 Interactive Robotic Painting Machine. Ben Grosser, 2011
 * http://bengrosser.com/projects/interactive-robotic-painting-machine/
