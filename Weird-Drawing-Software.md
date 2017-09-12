@@ -42,7 +42,7 @@ ink space. Zach Lieberman, 2015
 * https://www.youtube.com/watch?v=cufd7XnG4A8
 
 Kid Pix. Craig Hickman, 1989
-* https://en.wikipedia.org/wiki/Kid_Pix
+* http://red-green-blue.com/kid-pix-the-early-years/
 
 Mobility Agents. John F. Simon, Jr., 2005
 * http://www.numeral.com/projects/collaboration/mobility/mobility.php
