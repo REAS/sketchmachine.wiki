@@ -1,8 +1,17 @@
-Note: This isn't a comprehensive list; there's no attempt for it to be a full review. It's a working document to prepare for a one-hour presentation about the intertwined histories of Drawing, Animation, and Coding (DAC)
+Note: This isn't a comprehensive list; there's no attempt for it to be a full review. It's a working document to prepare for a one-hour presentation about the intertwined histories of drawing, animation, and coding -- therefore Drawing, Animation, Drawing Systems (DACS)
 
 ***
 
-Pre-Code (Direct Animation):
+The Medium:
+
+* David Hockney and the Quantel Paintbox. "Painting with Light." . _"There's no distance..."_
+* Samia Halaby and the Amiga. _"Use a material for what it's capable of doing", her idea extracted from the Bauhaus. "I came to the computer because of what its nature is, what it can do. The nature of programming, the possibility of motion and sound and time."_
+
+***
+
+### Pre-Code (Direct Animation and film):
+
+Working directly on the material through scratching, drawing, painting, or exposing the film to light
 
 * Man Ray. 
 * Len Lye. 
@@ -12,22 +21,16 @@ Pre-Code (Direct Animation):
 
 ***
 
-The Medium:
-
-* David Hockney in "Painting with Light." Quantel Paintbox. _Comparison to painting_
-
-***
-
 Drawing Systems:
 
 * Ivan Sutherland. Sketchpad. 1963
-* Craig TK. Kid Pix. 
-  _Precedent in MacPaint_
+* Bill Atkinson. MacPaint. 1984
+* Craig Hickman. Kid Pix. 1989 (Created original from frustration with MacPaint)
 * Jeffrey Alan Scudder. Shrub. 2014. http://shrub.ooo/ (Prior: I/O Brush by Tangible Media Group (2004) https://tangible.media.mit.edu/project/io-brush/ and Easel by Daniel Rozin (1998) http://www.smoothware.com/danny/neweasel.html)
 
 ***
 
-Animation Systems:
+Drawing Animation Systems:
 
 * Bob Sabiston. Rotoshop. 
 
