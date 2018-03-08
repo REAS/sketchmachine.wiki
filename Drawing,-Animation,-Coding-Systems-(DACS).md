@@ -57,7 +57,7 @@ Contemporary analog systems / outlying examples:
 * Zentangle - https://zentangle.com/pages/what-is-the-zentangle-method
 * James Saunders. with paper. - http://researchspace.bathspa.ac.uk/4654/1/with%20paper.pdf
 * Peace pilgrim's instructional drawing of spiritual growth: https://youtu.be/6CAsjZqYPME?t=14m53s
-* Ekaki Uta (絵描き歌) - Japanese genre of songs that teach children to draw certain figures. See: https://www.youtube.com/watch?v=L6_TpD9FFac or Google "絵描き歌".
+* Ekaki Uta (絵描き歌) - Japanese genre of songs that teach children to draw certain figures. See: https://www.youtube.com/watch?v=L6_TpD9FFac, https://www.youtube.com/watch?v=NH4pb_NlQBk or Google "絵描き歌".
 
 ***
 ***
