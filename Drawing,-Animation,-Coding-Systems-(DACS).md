@@ -60,3 +60,11 @@ Questions
 * What do you want from your work and how do you create software to support that? 
 * What is your idea of being an artist and how does software come into play?
 * The mindset of the composer vs. the mindset of the player/performer/conductor.
+
+***
+
+Intent
+
+* To create a tool for yourself to use to make things 
+* To create a tool/instrument to perform
+* To create a tool for others to create things (less common for artists)
