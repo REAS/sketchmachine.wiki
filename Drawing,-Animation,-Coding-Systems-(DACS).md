@@ -65,7 +65,7 @@ Questions
 
 ***
 
-Intent. 
+Intent
 
 * To create a tool for yourself to use to make things 
 * To create a tool/instrument to perform
