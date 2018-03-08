@@ -17,7 +17,7 @@ Working directly on the material through scratching, drawing, painting, collage,
 * Len Lye. A Colour Box. 1935.
 * Harry Smith. Early Abstractions. 1941-1957. (Compilation or earlier films preserved by Anthology Film Archives)
 * Norman McLaren. Hen Hop. 1942.
-* * Stan Brakhage. Mothlight. 1963.
+* Stan Brakhage. Mothlight. 1963.
 * Stan Brakhage. The Dante Quartet. 1987.
 
 ***
