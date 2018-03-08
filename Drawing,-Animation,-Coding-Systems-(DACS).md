@@ -2,11 +2,13 @@ Note: This isn't a comprehensive list; there's no attempt for it to be a full re
 
 ***
 
-Pre-Code (Drawing/scratching directly on film):
+Pre-Code (Direct Animation):
 
-* Stan Brakhage
-* Len Lye
-* Norman McLaren
+* Man Ray. 
+* Len Lye. 
+* Harry Smith. 
+* Norman McLaren. Hen Hop. 
+* Stan Brakhage. Moth Light.
 
 ***
 
