@@ -37,13 +37,18 @@ Drawing Animation Systems:
 * Bob Sabiston. Rotoshop. Year
 * Bob Sabiston. Inchworm Animation. Year 
 * Chris Milk and Aaron Koblin et al. The Exquisite Forest. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
+* Andrew Benson. Booby.club. https://boopy.club/
 
 ***
 
 Realtime (live) systems:
 
 * Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
-* Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/
+* Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES))
 
 ***
+
+Notes
+
+* "Miles Peyton face piece"
 
