@@ -35,6 +35,7 @@ Drawing Systems:
 Drawing Animation Systems:
 
 * Bob Sabiston. Rotoshop. 
+* Chris Milk and Aaron Koblin et al. The Exquisite Forest. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
 
 ***
 
