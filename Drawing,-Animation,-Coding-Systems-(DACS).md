@@ -13,9 +13,9 @@ Pre-Code (Direct Animation and film):
 
 Working directly on the material through scratching, drawing, painting, collage, or exposing the film to light
 
-* Man Ray. 
-* Len Lye. 
-* Harry Smith. 
+* Man Ray. Emak-Bakia. 1926 (Sections in the "Rayograph" technique)
+* Len Lye. A Colour Box. 1935
+* Harry Smith. Early Abstractions. 1941-1957 (Compilation or earlier films preserved by Anthology Film Archives)
 * Norman McLaren. Hen Hop. 1942
 * Stan Brakhage. Mothlight. 1963.
 * Stan Brakhage. The Dante Quartet. 1987.
@@ -25,6 +25,7 @@ Working directly on the material through scratching, drawing, painting, collage,
 Drawing Systems:
 
 * Ivan Sutherland. Sketchpad. 1963
+* Myron Krueger. Metaplay. 1970
 * Bill Atkinson. MacPaint. 1984
 * Craig Hickman. Kid Pix. 1989 (Created original from frustration with MacPaint)
 * Jeffrey Alan Scudder. Shrub. 2014. http://shrub.ooo/ (Prior: I/O Brush by Tangible Media Group (2004) https://tangible.media.mit.edu/project/io-brush/ and Easel by Daniel Rozin (1998) http://www.smoothware.com/danny/neweasel.html)
