@@ -48,7 +48,3 @@ Realtime (live) systems:
 
 ***
 
-Notes
-
-* "Miles Peyton face piece"
-
