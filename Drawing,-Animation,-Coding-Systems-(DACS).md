@@ -48,3 +48,7 @@ Realtime (live) systems:
 
 ***
 
+Connective Line
+
+Thomas Wilfred > Oskar Fischinger > Motion Phone > Rotoshop > Sketch Machine --> Performance and a realtime output
+The lumia existed in real time and space and Sketch Machine doesn't have the material qualities, but it's highly connected. File size and quick messages vs. a choreographed performance pieces.
