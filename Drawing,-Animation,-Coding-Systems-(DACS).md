@@ -1,4 +1,4 @@
-Note: This isn't a comprehensive list; there's no attempt for it to be a full review. It's a working document to prepare for a one-hour presentation about the intertwined histories of drawing, animation, and coding -- therefore Drawing, Animation, Drawing Systems (DACS)
+Note: This isn't a comprehensive list; there's no attempt for it to be a full review. It's a working document to prepare for a one-hour presentation about the intertwined histories of drawing, animation, and coding -- therefore Drawing, Animation, Drawing Systems (DACS). This is a relatively narrow view of a narrow topic.
 
 ***
 
@@ -11,13 +11,14 @@ The Medium:
 
 Pre-Code (Direct Animation and film):
 
-Working directly on the material through scratching, drawing, painting, or exposing the film to light
+Working directly on the material through scratching, drawing, painting, collage, or exposing the film to light
 
 * Man Ray. 
 * Len Lye. 
 * Harry Smith. 
-* Norman McLaren. Hen Hop. 
-* Stan Brakhage. Moth Light.
+* Norman McLaren. Hen Hop. 1942
+* Stan Brakhage. Mothlight. 1963.
+* Stan Brakhage. The Dante Quartet. 1987.
 
 ***
 
