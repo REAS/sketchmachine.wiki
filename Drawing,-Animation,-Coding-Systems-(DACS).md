@@ -64,7 +64,7 @@ Contemporary analog systems / outlying examples:
 
 Connective Line
 
-* Thomas Wilfred > Oskar Fischinger > Motion Phone > Rotoshop > Sketch Machine. Performance and a realtime output. The lumia existed in real time and space and Sketch Machine doesn't have the material qualities, but it's highly connected. File size and quick messages vs. a choreographed performance pieces.
+* Thomas Wilfred > Oskar Fischinger > Motion Phone > Inchworm > Sketch Machine. Performance and a realtime output. The Lumia existed in real time and space and Sketch Machine doesn't have the material qualities, but it's highly connected. File size and quick messages vs. a choreographed performance pieces.
 * The least interactive and most programmable vs. the most interactive and least programmable. Can programmable be replaced with "customizable", or are they inherently different things.
 
 ***
@@ -86,3 +86,22 @@ Intent
 _Some artists make tools and others don't. If an artist does make a tool, how does that tool relate to the practice._
 
 _What is the audience for the tools for others? A general audience of non-artists and non-coders vs. a too for artist-coders (Processing)_
+
+***
+
+Presentation
+
+What if preface each work with a slide that has a short instruction a la Sol LeWitt? For example:
+
+"Cut and paste small bits of semi-transparent organic matter to blank film stock." - Mothlight
+"Capture pieces of your visual environment and arrange them on a plane." - Shrub (also Mothlight?)
+
+"Compose and define relationships between 2 dimensional lines at any scale." - Sketchpad
+
+"Create improvised moving images." - Motion Phone / Clavilux / AVES
+
+"Codify mark-making to be machine executable." - Processing Drawing API / Turtle Graphics / AARON
+
+
+
+
