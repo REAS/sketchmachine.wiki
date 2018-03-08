@@ -65,7 +65,7 @@ Questions
 
 ***
 
-Intent
+Intent. Some artists make tools and others don't. If an artist does make a tool, how does it that tool relate to the practice.
 
 * To create a tool for yourself to use to make things 
 * To create a tool/instrument to perform
