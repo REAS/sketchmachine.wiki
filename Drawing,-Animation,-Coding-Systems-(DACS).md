@@ -1,4 +1,4 @@
-Note: This isn't a comprehensive list; there's no attempt for it to be a full review or overview. It's a working document to prepare for a one-hour presentation about the intertwined histories of Drawing, Animation, and Coding (DAC)
+Note: This isn't a comprehensive list; there's no attempt for it to be a full review. It's a working document to prepare for a one-hour presentation about the intertwined histories of Drawing, Animation, and Coding (DAC)
 
 ***
 
