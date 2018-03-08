@@ -48,7 +48,6 @@ Realtime (live) systems:
 
 ***
 ***
-***
 
 Connective Line
 
