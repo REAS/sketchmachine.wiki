@@ -4,12 +4,12 @@ Note: This isn't a comprehensive list; there's no attempt for it to be a full re
 
 The Medium:
 
-* David Hockney and the Quantel Paintbox. "Painting with Light." . _"There's no distance..."_
+* David Hockney and the Quantel Paintbox. "Painting with Light." _"There's no distance..."_
 * Samia Halaby and the Amiga. _"Use a material for what it's capable of doing", her idea extracted from the Bauhaus. "I came to the computer because of what its nature is, what it can do. The nature of programming, the possibility of motion and sound and time."_
 
 ***
 
-### Pre-Code (Direct Animation and film):
+Pre-Code (Direct Animation and film):
 
 Working directly on the material through scratching, drawing, painting, or exposing the film to light
 
