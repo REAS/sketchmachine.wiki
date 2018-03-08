@@ -71,6 +71,6 @@ Intent
 * To create a tool/instrument to perform
 * To create a tool for others to create things (less common for artists)
 
-_Some artists make tools and others don't. If an artist does make a tool, how does it that tool relate to the practice._
+_Some artists make tools and others don't. If an artist does make a tool, how does that tool relate to the practice._
 
 _What is the audience for the tools for others? A general audience of non-artists and non-coders vs. a too for artist-coders (Processing)_
