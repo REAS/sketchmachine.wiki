@@ -18,34 +18,46 @@ Working directly on the material through scratching, drawing, painting, collage,
 * Len Lye. A Colour Box. 1935.
 * Harry Smith. Early Abstractions. 1941-1957. (Compilation or earlier films preserved by Anthology Film Archives)
 * Norman McLaren. Hen Hop. 1942.
-* Stan Brakhage. Mothlight. 1963.
+* 🐦 Stan Brakhage. Mothlight. 1963.
 * Stan Brakhage. The Dante Quartet. 1987.
 
 ***
 
 Drawing Systems:
 
-* Ivan Sutherland. Sketchpad. 1963.
-* Myron Krueger. Metaplay. 1970.
+* 🐦 Ivan Sutherland. Sketchpad. 1963.
+* 🐦 Myron Krueger. Metaplay. 1970. Or Video Place? Is there footage of Metaplay?
 * Bill Atkinson. MacPaint. 1984.
-* Craig Hickman. Kid Pix. 1989. (Created originally from a frustration with MacPaint)
+* 🐦 Craig Hickman. Kid Pix. 1989. (Created originally from a frustration with MacPaint)
 * Jeffrey Alan Scudder. Shrub. 2014. http://shrub.ooo/ (Prior: I/O Brush by Tangible Media Group (2004) https://tangible.media.mit.edu/project/io-brush/ and Easel by Daniel Rozin (1998) http://www.smoothware.com/danny/neweasel.html)
+* 🐦 REAS, Fry et al. Processing.
+* 🐦 Harold Cohen. AARON.
 
 ***
 
 Drawing Animation Systems:
 
 * Bob Sabiston. Rotoshop. Year
-* Bob Sabiston. Inchworm Animation. Year 
+* 🐦 Bob Sabiston. Inchworm Animation. Year 
 * Chris Milk and Aaron Koblin et al. The Exquisite Forest. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
 * Andrew Benson. Booby.club. https://boopy.club/
 
 ***
 
-Realtime (live) systems:
+Realtime (live) systems (intersectionality with music):
 
 * Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
-* Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone. Motion Phone was highly influenced by experimental animation from the early 20th Century.)
+* 🐦 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone. Motion Phone was highly influenced by experimental animation from the early 20th Century.)
+* 🐦 Scott Snibbe. Motion Phone
+* Toshio Iwai. SNES Sound Factory. https://www.youtube.com/watch?v=foQGSPD1_L0
+
+***
+
+Contemporary analog systems / outlying examples:
+* Zentangle - https://zentangle.com/pages/what-is-the-zentangle-method
+* James Saunders. with paper. - http://researchspace.bathspa.ac.uk/4654/1/with%20paper.pdf
+* Peace pilgrim's instructional drawing of spiritual growth: https://youtu.be/6CAsjZqYPME?t=14m53s
+* Ekaki Uta (絵描き歌) - Japanese genre of songs that teach children to draw certain figures. See: https://www.youtube.com/watch?v=L6_TpD9FFac or Google "絵描き歌".
 
 ***
 ***
@@ -53,7 +65,7 @@ Realtime (live) systems:
 Connective Line
 
 * Thomas Wilfred > Oskar Fischinger > Motion Phone > Rotoshop > Sketch Machine. Performance and a realtime output. The lumia existed in real time and space and Sketch Machine doesn't have the material qualities, but it's highly connected. File size and quick messages vs. a choreographed performance pieces.
-* The least interactive and most programmable vs. the most interactive and least programmable
+* The least interactive and most programmable vs. the most interactive and least programmable. Can programmable be replaced with "customizable", or are they inherently different things.
 
 ***
 
