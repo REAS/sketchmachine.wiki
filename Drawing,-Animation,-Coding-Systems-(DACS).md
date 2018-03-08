@@ -1,4 +1,4 @@
-Note: This isn't a comprehensive list; there's no attempt for it to be a full review. It's a working document to prepare for a one-hour presentation about the intertwined histories of drawing, animation, and coding -- therefore Drawing/Animation/Coding Systems (DACS). This is a relatively narrow view of a narrow topic.
+Note: This isn't a comprehensive list; there's no attempt for it to be a full review. It's a working document to prepare for a one-hour presentation about the intertwined histories of drawing, animation, and coding - therefore Drawing, Animation, Coding Systems (DACS). This is a relatively narrow view of a narrow topic.
 
 ***
 
