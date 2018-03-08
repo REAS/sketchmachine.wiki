@@ -57,5 +57,6 @@ Connective Line
 
 Questions
 
-* What did you want from your work and how to did you create software to support that? 
-* What is your idea of being and artist and how does software come into play?
+* What do you want from your work and how do you create software to support that? 
+* What is your idea of being an artist and how does software come into play?
+* The mindset of the composer vs. the mindset of the player/performer/conductor.
