@@ -35,6 +35,8 @@ Working directly on the material through scratching, drawing, painting, collage,
 
 Software Drawing Systems:
 
+Environments to draw with software ranging from digital versions of analog tools to new ways of drawing only possible through software.
+
 * 🐦 Ivan Sutherland. Sketchpad. 1963.
 * Myron Krueger. Metaplay. 1970.
 * 🐦 Harold Cohen. AARON. YEAR
@@ -47,6 +49,8 @@ Software Drawing Systems:
 
 Software Animation Systems:
 
+New methods of creating animation that are unique to working with software.
+
 * Bob Sabiston. Rotoshop. YEAR.
 * 🐦 Bob Sabiston. Inchworm Animation. YEAR. 
 * Chris Milk and Aaron Koblin et al. The Exquisite Forest. YEAR. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
@@ -54,7 +58,9 @@ Software Animation Systems:
 
 ***
 
-Software Performance Systems (Intersection with sound/music):
+Software Performance Systems:
+
+Software to create and generate live animation by capturing and playing back gestures. There's a strong relationship to Direct Animation techniques.
 
 * 🐦 Myron Krueger. Videoplace. YEAR.
 * Toshio Iwai. Music Insects. 1992?. (Led to SNES Sound Factory (1994) <https://www.youtube.com/watch?v=foQGSPD1_L0> and Sim Tunes (1996))
