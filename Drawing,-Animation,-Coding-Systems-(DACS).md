@@ -37,7 +37,7 @@ Drawing Systems:
 
 * 🐦 Ivan Sutherland. Sketchpad. 1963.
 * Myron Krueger. Metaplay. 1970.
-* 🐦 Myron Krueger. Videoplace. DATE.
+* 🐦 Myron Krueger. Videoplace. YEAR.
 * 🐦 Harold Cohen. AARON. YEAR
 * Bill Atkinson. MacPaint. 1984.
 * 🐦 Craig Hickman. Kid Pix. 1989. (Created originally from a frustration with MacPaint)
@@ -48,10 +48,10 @@ Drawing Systems:
 
 Animation Systems:
 
-* Bob Sabiston. Rotoshop. Year
-* 🐦 Bob Sabiston. Inchworm Animation. Year 
-* Chris Milk and Aaron Koblin et al. The Exquisite Forest. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
-* Andrew Benson. Booby.club. https://boopy.club/
+* Bob Sabiston. Rotoshop. YEAR.
+* 🐦 Bob Sabiston. Inchworm Animation. YEAR. 
+* Chris Milk and Aaron Koblin et al. The Exquisite Forest. YEAR. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
+* Andrew Benson. Booby.club. YEAR. https://boopy.club/
 
 ***
 
@@ -60,7 +60,8 @@ Performance systems (intersection with sound/music):
 * 🍄 Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
 * 🐦 Scott Snibbe. Motion Phone. YEAR. (Highly influenced by experimental animation from the early 20th Century.)
 * 🐦🍄 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone.
-* Toshio Iwai. SNES Sound Factory. https://www.youtube.com/watch?v=foQGSPD1_L0
+* Toshio Iwai. SNES Sound Factory. YEAR. https://www.youtube.com/watch?v=foQGSPD1_L0
+* Toshio Iwai. Music Insects. YEAR. https://www.youtube.com/watch?v=foQGSPD1_L0
 
 ***
 ***
