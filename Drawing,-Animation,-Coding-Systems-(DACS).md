@@ -10,15 +10,24 @@ The Medium:
 
 ***
 
-Pre-Code (Direct Animation and film):
+Pre-Code (Analog Machines):
+
+Machines that produce cinematic images, often through performance
+
+* Magic Lanterns
+* 🍄 Thomas Wilfred. Lumia. 1919+. https://americanart.si.edu/exhibitions/lumia
+
+***
+
+Pre-Code (Direct Animation):
 
 Working directly on the material through scratching, drawing, painting, collage, or exposing the film to light
 
 * Man Ray. Emak-Bakia. 1926. (Sections in the "Rayograph" technique)
 * Len Lye. A Colour Box. 1935.
-* Harry Smith. Early Abstractions. 1941-1957. (Compilation or earlier films preserved by Anthology Film Archives)
+* 🍄 Harry Smith. Early Abstractions. 1941-1957. (Compilation of films preserved by Anthology Film Archives)
 * Norman McLaren. Hen Hop. 1942.
-* 🐦 Stan Brakhage. Mothlight. 1963.
+* 🐦🍄 Stan Brakhage. Mothlight. 1963.
 * Stan Brakhage. The Dante Quartet. 1987.
 
 ***
@@ -29,7 +38,7 @@ Drawing Systems:
 * 🐦 Myron Krueger. Metaplay. 1970. Or Video Place? Is there footage of Metaplay?
 * Bill Atkinson. MacPaint. 1984.
 * 🐦 Craig Hickman. Kid Pix. 1989. (Created originally from a frustration with MacPaint)
-* Jeffrey Alan Scudder. Shrub. 2014. http://shrub.ooo/ (Prior: I/O Brush by Tangible Media Group (2004) https://tangible.media.mit.edu/project/io-brush/ and Easel by Daniel Rozin (1998) http://www.smoothware.com/danny/neweasel.html)
+* 🍄 Jeffrey Alan Scudder. Shrub. 2014. http://shrub.ooo/ (Prior: I/O Brush by Tangible Media Group (2004) https://tangible.media.mit.edu/project/io-brush/ and Easel by Daniel Rozin (1998) http://www.smoothware.com/danny/neweasel.html)
 * 🐦 REAS, Fry et al. Processing.
 * 🐦 Harold Cohen. AARON.
 
@@ -46,9 +55,9 @@ Drawing Animation Systems:
 
 Realtime (live) systems (intersectionality with music):
 
-* Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
-* 🐦 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone. Motion Phone was highly influenced by experimental animation from the early 20th Century.)
-* 🐦 Scott Snibbe. Motion Phone
+* 🍄Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
+* 🐦 Scott Snibbe. Motion Phone. YEAR. (Highly influenced by experimental animation from the early 20th Century.)
+* 🐦🍄 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone.
 * Toshio Iwai. SNES Sound Factory. https://www.youtube.com/watch?v=foQGSPD1_L0
 
 ***
