@@ -37,7 +37,6 @@ Drawing Systems:
 
 * 🐦 Ivan Sutherland. Sketchpad. 1963.
 * Myron Krueger. Metaplay. 1970.
-* 🐦 Myron Krueger. Videoplace. YEAR.
 * 🐦 Harold Cohen. AARON. YEAR
 * Bill Atkinson. MacPaint. 1984.
 * 🐦 Craig Hickman. Kid Pix. 1989. (Created originally from a frustration with MacPaint)
@@ -57,6 +56,7 @@ Animation Systems:
 
 Performance systems (intersection with sound/music):
 
+* 🐦 Myron Krueger. Videoplace. YEAR.
 * 🍄 Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
 * 🐦 Scott Snibbe. Motion Phone. YEAR. (Highly influenced by experimental animation from the early 20th Century.)
 * 🐦🍄 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone.
