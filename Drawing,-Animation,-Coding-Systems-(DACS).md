@@ -33,7 +33,7 @@ Working directly on the material through scratching, drawing, painting, collage,
 
 ***
 
-Drawing Systems:
+Software Drawing Systems:
 
 * 🐦 Ivan Sutherland. Sketchpad. 1963.
 * Myron Krueger. Metaplay. 1970.
@@ -45,7 +45,7 @@ Drawing Systems:
 
 ***
 
-Animation Systems:
+Software Animation Systems:
 
 * Bob Sabiston. Rotoshop. YEAR.
 * 🐦 Bob Sabiston. Inchworm Animation. YEAR. 
@@ -54,7 +54,7 @@ Animation Systems:
 
 ***
 
-Performance systems (intersection with sound/music):
+Software Performance Systems (Intersection with sound/music):
 
 * 🐦 Myron Krueger. Videoplace. YEAR.
 * Toshio Iwai. Music Insects. 1992?. (Led to SNES Sound Factory (1994) <https://www.youtube.com/watch?v=foQGSPD1_L0> and Sim Tunes (1996))
