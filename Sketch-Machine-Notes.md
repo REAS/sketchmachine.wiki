@@ -4,10 +4,11 @@
 * Influence from TURUX (Dextro, Lia)
 
 
-**GIFS**
+**GIF**
 
-* Embrace robust, the old tech
-* 256 Colors (216 palette)
+* Graphics Interchange Format, 1987. Developed at CompuServe. Patents expired 2003/4.
+* Embrace robust, old tech
+* 256 Colors (216 web palette for Sketch Machine)
 * 1-bit transparency
 
 
