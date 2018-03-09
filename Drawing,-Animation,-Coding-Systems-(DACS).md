@@ -37,15 +37,15 @@ Drawing Systems:
 
 * 🐦 Ivan Sutherland. Sketchpad. 1963.
 * 🐦 Myron Krueger. Metaplay. 1970. Or Video Place? Is there footage of Metaplay?
+* 🐦 Harold Cohen. AARON. YEAR
 * Bill Atkinson. MacPaint. 1984.
 * 🐦 Craig Hickman. Kid Pix. 1989. (Created originally from a frustration with MacPaint)
+* 🐦 REAS, Fry et al. Processing. 2001+
 * 🍄 Jeffrey Alan Scudder. Shrub. 2014. http://shrub.ooo/ (Prior: I/O Brush by Tangible Media Group (2004) https://tangible.media.mit.edu/project/io-brush/ and Easel by Daniel Rozin (1998) http://www.smoothware.com/danny/neweasel.html)
-* 🐦 REAS, Fry et al. Processing.
-* 🐦 Harold Cohen. AARON.
 
 ***
 
-Drawing Animation Systems:
+Animation Systems:
 
 * Bob Sabiston. Rotoshop. Year
 * 🐦 Bob Sabiston. Inchworm Animation. Year 
@@ -54,21 +54,12 @@ Drawing Animation Systems:
 
 ***
 
-Realtime (live) systems (intersectionality with music):
+Performance systems (intersection with sound/music):
 
-* 🍄Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
+* 🍄 Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
 * 🐦 Scott Snibbe. Motion Phone. YEAR. (Highly influenced by experimental animation from the early 20th Century.)
 * 🐦🍄 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone.
 * Toshio Iwai. SNES Sound Factory. https://www.youtube.com/watch?v=foQGSPD1_L0
-
-***
-
-Contemporary analog systems / outlying examples and practices:
-* Zentangle - https://zentangle.com/pages/what-is-the-zentangle-method
-* James Saunders. with paper. - http://researchspace.bathspa.ac.uk/4654/1/with%20paper.pdf
-* Peace pilgrim's instructional drawing of spiritual growth: https://youtu.be/6CAsjZqYPME?t=14m53s
-* Ekaki Uta (絵描き歌) - Japanese genre of songs that teach children to draw certain figures. See: https://www.youtube.com/watch?v=L6_TpD9FFac, https://www.youtube.com/watch?v=NH4pb_NlQBk or Google "絵描き歌".
-* Chikara Matsumoto: http://www.takeninagawa.com/artists/cm/cm_info_1_en.html - Artist's YT Channel contains all his films: https://www.youtube.com/channel/UCbHvbbJ1nyAvxOMuvM_Ro3g
 
 ***
 ***
@@ -112,6 +103,16 @@ What if preface each work with a slide that has a short instruction a la Sol LeW
 "Create improvised moving images." - Motion Phone / Clavilux / AVES
 
 "Codify mark-making to be machine executable." - Processing Drawing API / Turtle Graphics / AARON
+
+***
+***
+
+Contemporary analog systems / outlying examples and practices:
+* Zentangle - https://zentangle.com/pages/what-is-the-zentangle-method
+* James Saunders. with paper. - http://researchspace.bathspa.ac.uk/4654/1/with%20paper.pdf
+* Peace pilgrim's instructional drawing of spiritual growth: https://youtu.be/6CAsjZqYPME?t=14m53s
+* Ekaki Uta (絵描き歌) - Japanese genre of songs that teach children to draw certain figures. See: https://www.youtube.com/watch?v=L6_TpD9FFac, https://www.youtube.com/watch?v=NH4pb_NlQBk or Google "絵描き歌".
+* Chikara Matsumoto: http://www.takeninagawa.com/artists/cm/cm_info_1_en.html - Artist's YT Channel contains all his films: https://www.youtube.com/channel/UCbHvbbJ1nyAvxOMuvM_Ro3g
 
 
 
