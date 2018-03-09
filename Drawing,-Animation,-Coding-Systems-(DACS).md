@@ -36,7 +36,8 @@ Working directly on the material through scratching, drawing, painting, collage,
 Drawing Systems:
 
 * 🐦 Ivan Sutherland. Sketchpad. 1963.
-* 🐦 Myron Krueger. Metaplay. 1970. Or Video Place? Is there footage of Metaplay?
+* Myron Krueger. Metaplay. 1970.
+* 🐦 Myron Krueger. Videoplace. DATE.
 * 🐦 Harold Cohen. AARON. YEAR
 * Bill Atkinson. MacPaint. 1984.
 * 🐦 Craig Hickman. Kid Pix. 1989. (Created originally from a frustration with MacPaint)
