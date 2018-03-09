@@ -80,6 +80,8 @@ John Maeda - TimePaint
 John Maeda - TK
 John Maeda - TK
 Jürg Lehni - Scriptographer
+Rhonda Forever - 
+Norman - James Paterson, Irene Alvarado, Amit Pitaru
 
 ***
 ***
