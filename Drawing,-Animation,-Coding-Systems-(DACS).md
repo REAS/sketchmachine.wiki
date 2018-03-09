@@ -58,10 +58,9 @@ Performance systems (intersection with sound/music):
 
 * 🐦 Myron Krueger. Videoplace. YEAR.
 * 🍄 Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
-* 🐦 Scott Snibbe. Motion Phone. YEAR. (Highly influenced by experimental animation from the early 20th Century.)
+* 🐦 Scott Snibbe. Motion Phone. 1995. (Highly influenced by experimental animation from the early 20th Century.)
 * 🐦🍄 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone.
-* Toshio Iwai. SNES Sound Factory. YEAR. https://www.youtube.com/watch?v=foQGSPD1_L0
-* Toshio Iwai. Music Insects. YEAR. https://www.youtube.com/watch?v=foQGSPD1_L0
+* Toshio Iwai. Music Insects. 1992?. (Led to SNES Sound Factory (1994) <https://www.youtube.com/watch?v=foQGSPD1_L0> and Sim Tunes (1996))
 
 ***
 ***
