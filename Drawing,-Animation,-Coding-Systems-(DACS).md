@@ -54,8 +54,7 @@ New methods of creating animation that are unique to working with software.
 
 * Bob Sabiston. Rotoshop. YEAR.
 * 🐦 Bob Sabiston. Inchworm Animation. YEAR. 
-* Chris Milk and Aaron Koblin et al. The Exquisite Forest. YEAR. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
-* Andrew Benson. Booby.club. YEAR. https://boopy.club/
+* 🍄 Chris Milk and Aaron Koblin et al. The Exquisite Forest. YEAR. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
 
 ***
 
@@ -68,6 +67,7 @@ Software to create and generate live animation by capturing and playing back ges
 * 🍄 Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
 * 🐦 Scott Snibbe. Motion Phone. 1995. (Influenced by experimental animation from the early 20th Century.)
 * 🐦🍄 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone.
+* Andrew Benson. Booby.club. YEAR. https://boopy.club/
 
 ***
 ***
@@ -111,6 +111,28 @@ What if preface each work with a slide that has a short instruction a la Sol LeW
 "Create improvised moving images." - Motion Phone / Clavilux / AVES
 
 "Codify mark-making to be machine executable." - Processing Drawing API / Turtle Graphics / AARON
+
+***
+
+J.A.S.
+
+* Welcome
+* Curation of the exhibition
+* Summary of each work
+
+REAS
+
+* Path (Software 1). 2001/2014
+* Network B. 2009
+* Still Life (RGB A). 2016
+* Processing...
+
+J.A.S.
+
+* TK
+* Shrub. 2014
+* 
+* 
 
 ***
 ***
