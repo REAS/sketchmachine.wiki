@@ -7,7 +7,6 @@ The Medium:
 * David Hockney and the Quantel Paintbox. "Painting with Light." _"There's no distance..."_
 * Samia Halaby and the Amiga. _"Use a material for what it's capable of doing", her idea extracted from the Bauhaus. "I came to the computer because of what its nature is, what it can do. The nature of programming, the possibility of motion and sound and time."_
 * Harold Cohen and LISP. _"I write programs, programs make drawings. Drawings made completely by the computer. This isn't the case of computer aided art-making."_ https://www.youtube.com/watch?v=IPczQgCuOOc
-* Thomas Wilfred and Light _"My own experiments began in May in 1905 in Copenhagen with a cigar box, a small incandescent lamp and some pieces of colored glass."_
 
 ***
 
@@ -16,7 +15,7 @@ Pre-Code (Analog Machines):
 Machines that produce cinematic images, often through performance
 
 * Magic Lanterns
-* 🍄 Thomas Wilfred. Lumia. 1919+. https://americanart.si.edu/exhibitions/lumia
+* 🍄 Thomas Wilfred. Lumia. 1919+. https://americanart.si.edu/exhibitions/lumia (_"My own experiments began in May in 1905 in Copenhagen with a cigar box, a small incandescent lamp and some pieces of colored glass."_)
 
 ***
 
