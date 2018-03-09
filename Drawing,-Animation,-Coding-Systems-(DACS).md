@@ -118,8 +118,8 @@ What if preface each work with a slide that has a short instruction a la Sol LeW
 J.A.S.
 
 * Welcome
-* Curation of the exhibition
-* Summary of each work
+* The exhibition (Title TK)
+* Work summary
 
 REAS
 
