@@ -58,7 +58,7 @@ Contemporary analog systems / outlying examples and practices:
 * James Saunders. with paper. - http://researchspace.bathspa.ac.uk/4654/1/with%20paper.pdf
 * Peace pilgrim's instructional drawing of spiritual growth: https://youtu.be/6CAsjZqYPME?t=14m53s
 * Ekaki Uta (絵描き歌) - Japanese genre of songs that teach children to draw certain figures. See: https://www.youtube.com/watch?v=L6_TpD9FFac, https://www.youtube.com/watch?v=NH4pb_NlQBk or Google "絵描き歌".
-* Chikara Matsumoto: http://www.takeninagawa.com/artists/cm/cm_info_1_en.html - Artists' YT Channel contains all his works: https://www.youtube.com/channel/UCbHvbbJ1nyAvxOMuvM_Ro3g
+* Chikara Matsumoto: http://www.takeninagawa.com/artists/cm/cm_info_1_en.html - Artist's YT Channel contains all his films: https://www.youtube.com/channel/UCbHvbbJ1nyAvxOMuvM_Ro3g
 
 ***
 ***
