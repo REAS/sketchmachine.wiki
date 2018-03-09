@@ -15,7 +15,7 @@ Pre-Code (Analog Machines):
 Machines that produce cinematic images, often through performance. 
 
 * Magic Lanterns
-* Phenakistiscope (1832), ... , Zoetrope (~1865)
+* Phenakistiscope (1832), ... , Zoetrope. ~1865. (These early platforms have a strong relationship to GIFs in their tight loops of frames.)
 * 🍄 Thomas Wilfred. Lumia. 1919+. https://americanart.si.edu/exhibitions/lumia (_"My own experiments began in May in 1905 in Copenhagen with a cigar box, a small incandescent lamp and some pieces of colored glass."_)
 
 ***
