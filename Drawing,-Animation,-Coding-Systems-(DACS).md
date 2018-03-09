@@ -68,7 +68,8 @@ Software to create and generate live animation by capturing and playing back ges
 * 🍄 Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
 * 🐦 Scott Snibbe. Motion Phone. 1995. (Influenced by experimental animation from the early 20th Century.)
 * 🐦🍄 Golan Levin. Yellowtail. 1998-2010. http://www.flong.com/projects/yellowtail/ (One piece of Audiovisual Environment Suite (AVES), influenced by Scott Snibbe's Motion Phone.
-* Andrew Benson. Booby.club. YEAR. https://boopy.club/
+* Zach Lieberman. Drawn. YEAR. http://thesystemis.com/projects/drawn/
+* Andrew Benson. Booby.club. 2017. https://boopy.club/
 
 ***
 ***
@@ -83,6 +84,8 @@ Jürg Lehni - Scriptographer
 Rhonda Forever - 
 Norman - James Paterson, Irene Alvarado, Amit Pitaru
 Time Bandit Tool - Karian Foehr https://vimeo.com/10282320
+Between Science and Garbage - Pierre Hébert and Bob Ostertag https://www.youtube.com/watch?v=5-boyZ9n4Ww
+
 
 ***
 ***
