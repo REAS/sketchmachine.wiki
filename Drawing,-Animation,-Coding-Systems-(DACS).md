@@ -76,15 +76,15 @@ Software to create and generate live animation by capturing and playing back ges
 
 To Add
 
-Chronodraw - Andreas Gysin
-John Maeda - TimePaint
-John Maeda - TK
-John Maeda - TK
-Jürg Lehni - Scriptographer
-Rhonda Forever - 
-Norman - James Paterson, Irene Alvarado, Amit Pitaru
-Time Bandit Tool - Karian Foehr https://vimeo.com/10282320
-Between Science and Garbage - Pierre Hébert and Bob Ostertag https://www.youtube.com/watch?v=5-boyZ9n4Ww
+* Chronodraw - Andreas Gysin
+* John Maeda - TimePaint
+* John Maeda - TK
+* John Maeda - TK
+* Jürg Lehni - Scriptographer
+* Rhonda Forever - 
+* Norman - James Paterson, Irene Alvarado, Amit Pitaru
+* Time Bandit Tool - Karian Foehr https://vimeo.com/10282320
+* Between Science and Garbage - Pierre Hébert and Bob Ostertag https://www.youtube.com/watch?v=5-boyZ9n4Ww
 
 
 ***
