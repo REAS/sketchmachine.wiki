@@ -25,8 +25,9 @@ Working directly on the material through scratching, drawing, painting, collage,
 
 * Man Ray. Emak-Bakia. 1926. (Sections in the "Rayograph" technique)
 * Len Lye. A Colour Box. 1935.
-* 🍄 Harry Smith. Early Abstractions. 1941-1957. (Compilation of films preserved by Anthology Film Archives)
+* Harry Smith. Early Abstractions. 1941-1957. (Compilation of films preserved by Anthology Film Archives)
 * Norman McLaren. Hen Hop. 1942.
+* 🍄 Len Lye. Free Radicals. 1958.
 * 🐦🍄 Stan Brakhage. Mothlight. 1963.
 * Stan Brakhage. The Dante Quartet. 1987.
 
