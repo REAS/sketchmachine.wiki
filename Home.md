@@ -1,1 +1,3 @@
-Welcome to the sketchmachine wiki!
+Sketch Machine Wiki-wiki-wiki!
+
+
