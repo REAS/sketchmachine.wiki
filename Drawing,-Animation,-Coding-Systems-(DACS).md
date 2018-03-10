@@ -35,6 +35,27 @@ Working directly on the material through scratching, drawing, painting, collage,
 
 ***
 
+Code Drawing/Animation Systems:
+
+Text-based programming languages and platforms with a specific focus on creating animation and drawing systems. These are general systems that are used to create more specific animation and drawing software. _(Some systems like ART-1 aren't included because they didn't focus on animation?)_
+
+* Ken Knowlton. BEFLIX. 1963+
+* Tom DeFanti. GRASS, ZGrass. 1974+
+* Wally Feurzeig, Seymour Papert, Cynthia Solomon. Logo. 1967+
+* Dan Winkler. HyperTalk. 1987. (Scripting language for Bill Atkinson's HyperCard.)
+* Bob Sabiston et al. BaD Windows (Bob & Dave's Windowing System). YEAR. (Created at the Visual Language Workshop at the MIT Media Lab.)
+* John H. Thompson et al. Lingo. 1989+. (Originally developed for MacroMind Director 2.2 and was extended through future releases.)
+* Gary Grossman et al. ActionScript. 1998. (First designed to control animation in Macromedia Flash.)
+* John Maeda. Design By Numbers. 1999+
+* 🐦 Fry, REAS et al. Processing. 2001+
+* Just van Rossum, Erik van Blokland. DrawBot. 2003. (First Python system?)
+* Zach Lieberman, Theo Watson, Arturo Castro. OpenFrameworks. 2005. 
+* Jürg Lehni. Scriptographer. 2001-2012. (Plugin for Adobe Illustrator)
+* Jürg Lehni. Paper.js. 2011. 
+* Lauren McCarthy et al. p5.js. 2014. (JavaScript interpretation of Processing) 
+
+***
+
 Software Drawing Systems:
 
 Environments to draw with software ranging from digital versions of analog tools to new ways of drawing only possible through software.
@@ -44,7 +65,6 @@ Environments to draw with software ranging from digital versions of analog tools
 * 🐦 Harold Cohen. AARON. YEAR
 * Bill Atkinson. MacPaint. 1984.
 * 🐦 Craig Hickman. Kid Pix. 1989. (Created originally from a frustration with MacPaint)
-* 🐦 REAS, Fry et al. Processing. 2001+
 * 🍄 Jeffrey Alan Scudder. Shrub. 2014. http://shrub.ooo/ (Prior: I/O Brush by Tangible Media Group (2004) https://tangible.media.mit.edu/project/io-brush/ and Easel by Daniel Rozin (1998) http://www.smoothware.com/danny/neweasel.html)
 
 ***
@@ -53,7 +73,6 @@ Software Animation Systems:
 
 New methods of creating animation that are unique to working with software.
 
-* Bob Sabiston (el al.?) BaD Windows (Bob & Dave's Windowing System). YEAR.
 * Bob Sabiston. Rotoshop. ~1998+. (Used to create Roadhead, Snack and Drink, Waking Life, etc.)
 * 🐦 Bob Sabiston. Inchworm Animation. 2011. 
 * 🍄 Chris Milk and Aaron Koblin et al. The Exquisite Forest. 2012. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
@@ -81,7 +100,6 @@ To Add
 * John Maeda - TimePaint
 * John Maeda - TK
 * John Maeda - TK
-* Jürg Lehni - Scriptographer
 * Rhonda Forever - 
 * Norman - James Paterson, Irene Alvarado, Amit Pitaru
 * Time Bandit Tool - Karian Foehr https://vimeo.com/10282320
