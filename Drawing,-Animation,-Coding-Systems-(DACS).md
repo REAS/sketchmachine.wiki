@@ -103,7 +103,8 @@ To Add
 * Rhonda Forever - 
 * Norman - James Paterson, Irene Alvarado, Amit Pitaru
 * Time Bandit Tool - Karian Foehr https://vimeo.com/10282320
-* Between Science and Garbage - Pierre Hébert and Bob Ostertag https://www.youtube.com/watch?v=5-boyZ9n4Ww
+* Pierre Hébert and Bob Ostertag. Between Science and Garbage. https://www.youtube.com/watch?v=5-boyZ9n4Ww (Is there a more general software system for this? It utilized an early version of what became Jitter?)
+* Paul Haeberli. DynaDraw. 1989. http://www.graficaobscura.com/dyna/index.html 
 
 
 ***
