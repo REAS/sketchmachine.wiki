@@ -17,7 +17,7 @@ Machines that produce cinematic images, often through performance.
 * Magic Lanterns. ~1659.
 * Phenakistiscope. ~1832. ... Zoetrope. ~1865. (These early platforms have a strong relationship to GIFs in their tight loops of frames.)
 * Thomas Wilfred. Lumia. 1919+. https://americanart.si.edu/exhibitions/lumia (_"My own experiments began in May in 1905 in Copenhagen with a cigar box, a small incandescent lamp and some pieces of colored glass."_)
-* 🍄 Mary Hallock-Greenewalt. Sarabet. 1919+. http://www2.hsp.org/collections/manuscripts/g/0867Musical.html 
+* 🐦🍄 Mary Hallock-Greenewalt. Sarabet. 1919+. http://www2.hsp.org/collections/manuscripts/g/0867Musical.html 
 * John and James Whitney. TK. TK.
 
 ***
@@ -30,7 +30,7 @@ Working directly on the material through scratching, drawing, painting, collage,
 * Len Lye. A Colour Box. 1935.
 * Harry Smith. Early Abstractions. 1941-1957. (Compilation of films preserved by Anthology Film Archives)
 * Norman McLaren. Hen Hop. 1942.
-* 🍄 Len Lye. Free Radicals. 1958.
+* 🐦🍄 Len Lye. Free Radicals. 1958.
 * 🐦🍄 Stan Brakhage. Mothlight. 1963.
 * Stan Brakhage. The Dante Quartet. 1987.
 
@@ -42,7 +42,7 @@ Text-based programming languages and platforms with a specific focus on creating
 
 * Ken Knowlton. BEFLIX. 1963+
 * Tom DeFanti. GRASS, ZGrass. 1974+
-* Wally Feurzeig, Seymour Papert, Cynthia Solomon. Logo. 1967+
+* 🐦 Wally Feurzeig, Seymour Papert, Cynthia Solomon. Logo. 1967+
 * Dan Winkler. HyperTalk. 1987. (Scripting language for Bill Atkinson's HyperCard.)
 * Bob Sabiston et al. BaD Windows (Bob & Dave's Windowing System). YEAR. (Created at the Visual Language Workshop at the MIT Media Lab.)
 * John H. Thompson et al. Lingo. 1989+. (Originally developed for MacroMind Director 2.2 and was extended through future releases.)
@@ -85,7 +85,7 @@ Software Performance Systems:
 
 Software to create and generate live animation by capturing and playing back gestures. There's a strong relationship to Direct Animation techniques.
 
-* 🐦 Myron Krueger. Videoplace. YEAR.
+* 🐦 Myron Krueger. Videoplace. 1974-80s https://www.youtube.com/watch?v=YyIWzapmOLI
 * Toshio Iwai. Music Insects. 1992?. (Led to SNES Sound Factory (1994) <https://www.youtube.com/watch?v=foQGSPD1_L0> and Sim Tunes (1996))
 * 🍄 Dextro, Lia. TURUX. 1995-2001. http://dextro.org/default_bc.html, http://www.turux.at/Turux.html
 * 🐦 Scott Snibbe. Motion Phone. 1995. (Influenced by experimental animation from the early 20th Century.)
