@@ -1,3 +1,6 @@
+Sketch Machine (www.sketchmachine.net) is public animation software for creating freehand animations in real time or frame by frame. The software is simple and intuitive to use and additional features can be enabled when the animator is ready for more. Animations can be exported as GIFs and immediately shared through the web. Sketch Machine is created within the tradition of “direct animation” works by Len Lye and Stan Brakhage and exploratory drawing software like Kid Pix and TURUX. 
+
+
 **History of Direction Animation**
 
 * Influence from Lye, Smith, McLaren, Brakhage
@@ -16,6 +19,6 @@
 
 * Each tool can be customized with "type", color, and size
 * Draw with more than one tool at a time
-* Draw into multiple frames as once (Is this from Inchworm?)
+* Draw into multiple frames as once
 
 
