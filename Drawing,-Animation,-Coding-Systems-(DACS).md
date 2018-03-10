@@ -43,12 +43,14 @@ Text-based programming languages and platforms with a specific focus on creating
 * Ken Knowlton. BEFLIX. 1963+
 * Tom DeFanti. GRASS, ZGrass. 1974+
 * 🐦 Wally Feurzeig, Seymour Papert, Cynthia Solomon. Logo. 1967+
+* John Warnock et al. PostScript. 1982+
 * Dan Winkler. HyperTalk. 1987. (Scripting language for Bill Atkinson's HyperCard.)
 * Bob Sabiston et al. BaD Windows (Bob & Dave's Windowing System). YEAR. (Created at the Visual Language Workshop at the MIT Media Lab.)
 * John H. Thompson et al. Lingo. 1989+. (Originally developed for MacroMind Director 2.2 and was extended through future releases.)
+* OpenGL. TK. TK
 * Gary Grossman et al. ActionScript. 1998. (First designed to control animation in Macromedia Flash.)
 * John Maeda. Design By Numbers. 1999+
-* 🐦 Fry, REAS et al. Processing. 2001+
+* 🐦 Fry, REAS et al. Processing. 2001+ (PostScript + OpenGL + Design By Numbers, inspired by Logo and BASIC.)
 * Just van Rossum, Erik van Blokland. DrawBot. 2003. (First Python system?)
 * Zach Lieberman, Theo Watson, Arturo Castro. OpenFrameworks. 2005. 
 * Jürg Lehni. Scriptographer. 2001-2012. (Plugin for Adobe Illustrator)
