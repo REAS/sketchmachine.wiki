@@ -107,7 +107,7 @@ To Add
 * Rhonda Forever - 
 * Norman - James Paterson, Irene Alvarado, Amit Pitaru
 * Time Bandit Tool - Karian Foehr https://vimeo.com/10282320
-* Pierre Hébert and Bob Ostertag. Between Science and Garbage. https://www.youtube.com/watch?v=5-boyZ9n4Ww (Is there a more general software system for this? It utilized an early version of what became Jitter?)
+* 🐦 Pierre Hébert and Bob Ostertag. Between Science and Garbage. https://www.youtube.com/watch?v=5-boyZ9n4Ww (Is there a more general software system for this? It utilized an early version of what became Jitter?)
 * Paul Haeberli. DynaDraw. 1989. http://www.graficaobscura.com/dyna/index.html 
 
 
@@ -131,21 +131,22 @@ Questions
 
 Intent
 
-* To create a tool for yourself to use to make things 
-* To create a tool/instrument to perform
-* To create a tool for others to create things (less common for artists)
+* To create a tool for yourself to use to make things.
+* To create a tool/instrument to perform.
+* To create a tool for others to create things (less common for artists).
 
 _Some artists make tools and others don't. If an artist does make a tool, how does that tool relate to the practice._
 
-_What is the audience for the tools for others? A general audience of non-artists and non-coders vs. a too for artist-coders (Processing)_
+_What is the audience for the tools for others? A general audience of non-artists and non-coders vs. a tool for artist-coders (Processing)_
 
 ***
 
 Presentation
 
-What if preface each work with a slide that has a short instruction a la Sol LeWitt? For example:
+What if we preface each work with a slide that has a short instruction a la Sol LeWitt? For example:
 
 "Cut and paste small bits of semi-transparent organic matter to blank film stock." - Mothlight
+
 "Capture pieces of your visual environment and arrange them on a plane." - Shrub (also Mothlight?)
 
 "Compose and define relationships between 2 dimensional lines at any scale." - Sketchpad
@@ -158,23 +159,29 @@ What if preface each work with a slide that has a short instruction a la Sol LeW
 
 J.A.S.
 
-* Welcome
-* The exhibition (Title TK)
-* Work summary
+* Welcome Casey & thank everyone involved.
+* Summary of the exhibition _Make Pictures_ and the artworks on display.
 
 REAS
 
-* Path (Software 1). 2001/2014
+* Path (Software 1). 2001/2014  🐦💬 "Please show the English instructions as well?"
 * Network B. 2009
 * Still Life (RGB A). 2016
 * Processing...
 
 J.A.S.
 
-* TK
+* thePRBAT. 2009-2011
 * Shrub. 2014
-* 
-* 
+* No Paint. 2016
+* Dot. 2017
+
+REAS & J.A.S.
+
+*
+*
+*
+*
 
 ***
 ***
