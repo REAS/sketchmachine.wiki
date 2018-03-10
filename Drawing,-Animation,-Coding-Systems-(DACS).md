@@ -18,6 +18,7 @@ Machines that produce cinematic images, often through performance.
 * Phenakistiscope. ~1832. ... Zoetrope. ~1865. (These early platforms have a strong relationship to GIFs in their tight loops of frames.)
 * Thomas Wilfred. Lumia. 1919+. https://americanart.si.edu/exhibitions/lumia (_"My own experiments began in May in 1905 in Copenhagen with a cigar box, a small incandescent lamp and some pieces of colored glass."_)
 * 🍄 Mary Hallock-Greenewalt. Sarabet. 1919+. http://www2.hsp.org/collections/manuscripts/g/0867Musical.html 
+* John and James Whitney. TK. TK.
 
 ***
 
@@ -76,6 +77,7 @@ New methods of creating animation that are unique to working with software.
 * Bob Sabiston. Rotoshop. ~1998+. (Used to create Roadhead, Snack and Drink, Waking Life, etc.)
 * 🐦 Bob Sabiston. Inchworm Animation. 2011. 
 * 🍄 Chris Milk and Aaron Koblin et al. The Exquisite Forest. 2012. http://www.exquisiteforest.com/forest (See Flicker: http://www.exquisiteforest.com/tree/199008, http://www.exquisiteforest.com/tree/199008?v=2584019. Origins in the Johhny Cash Project http://www.thejohnnycashproject.com/)
+* Ted Wiggin. Tinker Yonder. 2017. https://vimeo.com/245025872/
 
 ***
 
