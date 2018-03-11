@@ -18,7 +18,7 @@ Machines that produce cinematic images, often through performance.
 * Phenakistiscope. ~1832. ... Zoetrope. ~1865. (These early platforms have a strong relationship to GIFs in their tight loops of frames.)
 * Thomas Wilfred. Lumia. 1919+. https://americanart.si.edu/exhibitions/lumia (_"My own experiments began in May in 1905 in Copenhagen with a cigar box, a small incandescent lamp and some pieces of colored glass."_)
 * 🐦🍄 Mary Hallock-Greenewalt. Sarabet. 1919+. http://www2.hsp.org/collections/manuscripts/g/0867Musical.html 
-* John Whitney. (Did the machine have a name?). ~1950+. (Customized M5 antiaircraft mechanism.) https://www.youtube.com/watch?v=5eMSPtm6u5Y
+* John Whitney. (Did the machine have a name?). ~1950+. (Customized M5 antiaircraft mechanism. Whitney was a clear bridge between analog and digital machines/systems. It's something he thought about and articulated in interviews.) https://www.youtube.com/watch?v=5eMSPtm6u5Y
 
 ***
 
