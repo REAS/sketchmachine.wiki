@@ -1,3 +1,9 @@
+**Drawing ✏️ Animation**
+
+* Drawing is emphasized in childhood, but not animation
+* Sketch Machine is a simple tool to explore animation
+* Sketch Machine encourages people to draw animations and to share them online
+
 **History of Direction Animation**
 
 * Influence from Lye, Smith, McLaren, Brakhage
