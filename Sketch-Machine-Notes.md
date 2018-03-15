@@ -1,8 +1,9 @@
 **Drawing ✏️ Animation**
 
-* Drawing is emphasized in childhood, but not animation
 * Sketch Machine is a simple tool to explore animation
+* Drawing is emphasized in childhood, but not animation
 * Sketch Machine encourages people to draw animations and to share them online
+* Digital drawings by coloring pixels, not pigment on paper 
 
 **History of Direction Animation**
 
