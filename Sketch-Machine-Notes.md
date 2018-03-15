@@ -5,7 +5,7 @@
 * Sketch Machine encourages people to draw animations and to share them online
 * Digital drawings by coloring pixels, not pigment on paper 
 
-**History of Direction Animation**
+**History of Direct Animation**
 
 * Influence from Lye, Smith, McLaren, Brakhage
 * Influence from TURUX (Dextro, Lia)
