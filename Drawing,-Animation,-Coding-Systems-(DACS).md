@@ -100,13 +100,14 @@ Software to create and generate live animation by capturing and playing back ges
 
 To Add
 
-* Chronodraw - Andreas Gysin
+* Andreas Gysin. Chronodraw. 
 * John Maeda - TimePaint
 * John Maeda - TK
 * John Maeda - TK
-* Rhonda Forever - 
-* Norman - James Paterson, Irene Alvarado, Amit Pitaru
-* Time Bandit Tool - Karian Foehr https://vimeo.com/10282320
+* Amit Pitaru, Zach Lieberman, Zach Gage. Rhonda Forever. 
+* Amit Pitaru. Sonic Wire Sculptor. 
+* James Paterson, Irene Alvarado, Amit Pitaru. Norman. 
+* Karian Foehr. Time Bandit Tool -  https://vimeo.com/10282320
 * 🐦 Pierre Hébert and Bob Ostertag. Between Science and Garbage. https://www.youtube.com/watch?v=5-boyZ9n4Ww (Is there a more general software system for this? It utilized an early version of what became Jitter?)
 * Paul Haeberli. DynaDraw. 1989. http://www.graficaobscura.com/dyna/index.html 
 
